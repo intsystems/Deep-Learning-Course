@@ -36,7 +36,7 @@ This course provides a comprehensive exploration of modern deep learning techniq
 | 10 | November, 10 | Diffusion Models, Flow Matching | [lecture](lectures/lecture-10.pdf) | [seminar](seminars/seminar-10.ipynb) | [record](https://www.youtube.com/watch?v=YdHJ2SiZ0eo) |
 | 11 | November, 17 | Multimodality, CLIP, BLIP, LLaVA, QWEN | [lecture](lectures/lecture-11.pdf) | [seminar](seminars/seminar-11.ipynb) | [record](https://www.youtube.com/live/Xzvfjw9xupQ?si=E_8f_KS1eAy9qZpu) |
 | 12 | November, 24 | TBA | TBA | TBA | TBA |
-| 13 | December, 1 | Quantization, Pruning, Distillation, KV-Cache, Flash Attention | [lecture](lectures/lecture-13.pdf) | [seminar](seminars/seminar-13.ipynb) | TBA |
+| 13 | December, 1 | Quantization, Pruning, Distillation, KV-Cache, Flash Attention | [lecture](lectures/lecture-13.pdf) | [seminar](seminars/seminar-13.ipynb) | [record](https://www.youtube.com/live/76aLQSOTgWE?si=8T-agUQlW149h4rO) |
 | 14 | December, 8 | TBA | TBA | TBA | TBA |
 
 ## Homeworks
